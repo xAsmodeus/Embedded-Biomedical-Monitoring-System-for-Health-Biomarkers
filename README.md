@@ -72,7 +72,7 @@ MIT [License](LICENSE/)
 
 ## 🙌 Credits
 
-Available on (credits.txt)
+Available on [credits.txt](credits.txt/) 
 
 ---
 
